@@ -16,7 +16,6 @@ Your Clinic's AI-Powered Front Desk
   <b>Smart Healthcare • AI Automation • Patient Communication</b>
 </p>---## 🖥️ Project Preview
 
-![CareFlow Dashboard](assets/careflow-dashboard.png)
 
 🩺 About CareFlow
 
