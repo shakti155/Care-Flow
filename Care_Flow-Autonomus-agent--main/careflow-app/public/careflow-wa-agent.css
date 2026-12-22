@@ -1,0 +1,11 @@
+.cf-wa-agent{border-top:1px solid #e8ecef;margin-top:14px;padding-top:14px}
+.cf-wa-head{align-items:center;display:flex;justify-content:space-between}
+.cf-wa-head strong{font-size:13px}
+.cf-wa-pill{border-radius:999px;font-size:11px;font-weight:600;padding:3px 9px}
+.cf-wa-on{background:#e6f5ee;color:#2d8a5e}.cf-wa-off{background:#f0f2f4;color:#7b868c}
+.cf-wa-sub{color:#6b777d;font-size:12px;margin:6px 0 10px}
+.cf-wa-sub a{color:#25705f;font-weight:600;text-decoration:none}
+.cf-wa-btn{background:#25705f;border:0;border-radius:10px;color:#fff;cursor:pointer;font:600 13px inherit;padding:9px 14px;width:100%}
+.cf-wa-btn:hover{background:#1f5f50}.cf-wa-btn:disabled{cursor:wait;opacity:.6}
+.cf-wa-btn-off{background:#fff;border:1px solid #cfd6da;color:#3b464c}.cf-wa-btn-off:hover{background:#f6f8f9}
+.cf-wa-note{background:#f4f8f7;border-radius:8px;color:#34504a;font-size:12px;margin:10px 0 0;padding:8px 10px}
