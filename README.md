@@ -1,136 +1,93 @@
-# Care-Flow
-a clinic dashboard where an AI voice agent books appointments by phone, patients get an SMS with a video-consult link, and bookings appear live. Built-in browser-to-browser video calls, no outside video service."BE HEALTHY LIVE HEALTHY"
-🔴 CAREFLOW
-
-Your Clinic's AI-Powered Front Desk
-
-<p align="center">
-  <a href="https://www.youtube.com/@shakti-p4n">
-    <img src="https://img.shields.io/badge/▶_WATCH_ON-YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube"/>
-  </a>
-  &nbsp;
-  <a href="https://care-flow-q2qg.onrender.com/">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE-LIVE_PROTOTYPE-E53935?style=for-the-badge" alt="Live Prototype"/>
-  </a>
-</p><p align="center">
-  <b>Smart Healthcare • AI Automation • Patient Communication</b>
-</p>---## 🖥️ Project Preview
-
-
-🩺 About CareFlow
-
-CareFlow is an AI-powered clinic management and communication solution designed to simplify appointment handling and reduce the manual workload of clinic staff.
-
-It brings appointment requests, patient messages, reminders, and clinic operations together through an intelligent dashboard and AI assistant.
-
-Our goal is to make clinic communication more organised, efficient, and patient-friendly.
-
-✨ Key Features
-
-Feature| Description
-🤖 AI Assistant| Understands appointment-related patient requests
-📅 Appointment Management| Helps staff manage and confirm appointments
-💬 Message Management| Handles incoming WhatsApp and Gmail requests
-📞 AI Voice Calls| Supports automated appointment communication
-📩 SMS Notifications| Sends appointment-related reminders
-👨‍⚕️ Doctor Management| Organises doctor information
-📊 Dashboard| Provides an overview of clinic activities
-📁 Patient Records| Helps organise patient information
-⚙️ Automation| Supports automated communication workflows
-
-🔄 How CareFlow Works
-
-flowchart TD
-    A["Patient Request"] --> B["WhatsApp / Gmail / Phone"]
-    B --> C["CareFlow AI Assistant"]
-    C --> D["Understand Appointment Request"]
-    D --> E["Clinic Staff Dashboard"]
-    E --> F["Staff Reviews and Confirms"]
-    F --> G["Appointment Communication"]
-    G --> H["Message / SMS / AI Voice Call"]
-    H --> I["Patient Notification"]
-
-🏗️ System Architecture
-
-flowchart TD
-    A["Patient"] --> B["Communication Channels"]
-    B --> C["Node.js API"]
-    C --> D["AI Processing - Ollama"]
-    D --> E["Appointment Workflow"]
-    E --> F["React Dashboard"]
-    F --> G["Clinic Staff"]
-
-    E --> H["Communication Services"]
-    H --> I["WhatsApp / Gmail"]
-    H --> J["Fast2SMS"]
-    H --> K["OmniDimension Voice"]
-
-🛠️ Technology Stack
-
-Technology| Purpose
-React| Frontend dashboard
-Node.js| Backend API
-Ollama| Local AI processing
-Qwen3:8B| AI language model
-Playwright| Browser automation
-OmniDimension| AI voice communication
-Fast2SMS| SMS notifications
-
-🔐 Privacy & Safety
-
-CareFlow is designed with privacy and controlled communication in mind.
-
-- Local-first AI processing.
-- Consent-first outbound communication.
-- Configured recipient allowlist.
-- Outbound communication disabled by default.
-- Staff confirmation before sending messages.
-- Appointment-focused AI assistance.
-
-Important: CareFlow is an appointment-management assistant, not a medical diagnosis or treatment system.
-
-🎯 Target Users
-
-- Small and independent clinics
-- Dental clinics
-- Multi-doctor clinics
-- Diagnostic centres and laboratories
-- Rural and semi-urban healthcare centres
-
-🚀 Future Scope
-
-- Official WhatsApp Business API integration.
-- Google Sheets synchronisation.
-- Secure login and role-based access.
-- Database integration for real clinic records.
-- Electronic Health Record (EHR) integration.
-- Regional-language communication.
-- Enhanced appointment automation.
-
-📌 Project Status
-
-CareFlow is currently presented as a prototype using sample data. Some notification and reminder workflows may be simulated.
-
-Before deployment in a real clinic, additional authentication, security, privacy, database and regulatory reviews are required.
-
-👥 Team SPARKZ
-
-Snapdragon Hackathon – AI-Powered Smart Healthcare
-
-Team Member| Department
-Shakti K| Computer Science and Engineering
-Shiree Lakshith K.S| Electronics and Communication Engineering
-
-🔗 Project Links
-
-- 🌐 Live Prototype: https://care-flow-q2qg.onrender.com/
-- ▶️ YouTube: https://www.youtube.com/@shakti-p4n
-- 💻 GitHub Repository: https://github.com/shakti155/Care-Flow
-
----
-
-<p align="center">
-  <b>❤️ Built by Team SPARKZ</b>
-  <br/>
-  <i>Making healthcare communication smarter with AI.</i>
-</p>
+# 🩺 CareFlow
+ 
+**Your clinic's AI-powered front desk.** CareFlow books appointments from phone calls and WhatsApp, sends reminders, and shows everything on one dashboard.
+ 
+<p align="center"><a href="https://www.youtube.com/@shakti-p4n"><img src="https://img.shields.io/badge/▶_WATCH_ON-YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube"></a> <a href="https://care-flow-1.onrender.com/"><img src="https://img.shields.io/badge/🚀_EXPLORE-LIVE_PROTOTYPE-E53935?style=for-the-badge" alt="Live prototype"></a></p>
+ 
+> Built by **Team SPARKZ** for the Snapdragon Hackathon, AI-Powered Smart Healthcare.
+ 
+## ✨ Features
+ 
+| Feature | What it does |
+|---|---|
+| 📅 Appointments and slots | Manual, phone and WhatsApp bookings in one place |
+| 📞 AI voice calls | Outbound calls through an OmniDimension agent |
+| ⏰ Reminder calls | A second agent calls before appointments, or on demand |
+| 💬 WhatsApp auto-reply | Works with a bot running on a separate InstaBox machine |
+| 📩 SMS | Sent through Fast2SMS |
+| 🤖 AI chat | Gemini, Groq and NVIDIA, with automatic failover |
+| 🎥 Video consult | Browser-to-browser calls with the doctor |
+| 📊 Records and activity log | History of calls, messages and bookings |
+ 
+## 🔄 How it works
+ 
+```mermaid
+flowchart LR
+    P[Patient] -->|Phone| O[OmniDimension agent]
+    P -->|WhatsApp| W[InstaBox bot]
+    O -->|Webhook| S[CareFlow server]
+    W -->|API| S
+    S --> D[Dashboard]
+    S --> M[SMS and reminder calls]
+```
+ 
+## 🛠️ Tech
+ 
+One Node.js server (`server.mjs`) with no npm dependencies, serving the dashboard from `public/`.
+ 
+## 🚀 Run locally
+ 
+Needs Node 18 or newer.
+ 
+```bash
+git clone https://github.com/shakti155/Care-Flow.git
+cd Care-Flow/Care_Flow-Autonomus-agent--main/careflow-app
+node server.mjs      # open http://localhost:3001
+node test.mjs        # run the checks
+```
+ 
+## ⚙️ Environment variables
+ 
+| Variable | Purpose |
+|---|---|
+| `OMNIDIMENSION_API_KEY` | Voice calls |
+| `OMNIDIMENSION_AGENT_ID` | AI and outbound call agent |
+| `OMNIDIMENSION_REMINDER_AGENT_ID` | Reminder agent |
+| `OMNIDIMENSION_WEBHOOK_SECRET` | Protects the webhook (you choose it) |
+| `FAST2SMS_API_KEY` | SMS |
+| `GEMINI_API_KEY`, `GROQ_API_KEY`, `NVIDIA_API_KEY` | AI chat (at least one) |
+| `INSTABOX_API_KEY`, `INSTABOX_MACHINE_ID` | Wake the WhatsApp machine |
+ 
+Never commit real keys.
+ 
+## ☁️ Deploy on Render
+ 
+1. Create a **Web Service** from this repository.
+2. **Root Directory:** `Care_Flow-Autonomus-agent--main/careflow-app`
+3. Leave the build command empty (if Render requires one, use `npm install`). Start command: `node server.mjs`
+4. Add the environment variables above.
+5. In each OmniDimension agent, set the post-call webhook to `https://YOUR-APP.onrender.com/api/omni/webhook?secret=YOUR_SECRET`
+ 
+The free plan sleeps and loses saved data on restart. Use a paid instance with a disk for real use.
+ 
+## 🔐 Safety and limits
+ 
+- This is a **prototype**. The dashboard has **no login**, so anyone with the address can see records and start calls or SMS. Use test data only.
+- Contact only patients who have agreed.
+- CareFlow handles appointments. It does not give medical diagnosis or treatment.
+- The WhatsApp bot script is not part of this repository.
+ 
+## 🗺️ Roadmap
+ 
+- Staff login and roles
+- A proper database
+- Official WhatsApp Business API
+- Regional language support
+ 
+## 👥 Team SPARKZ
+ 
+| Member | Department |
+|---|---|
+| Shakti K | Computer Science and Engineering |
+| Shiree Lakshith K.S | Electronics and Communication Engineering |
+ 
