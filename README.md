@@ -136,3 +136,4 @@ The free plan sleeps and loses saved data on restart. Use a paid instance with a
 - 💻 Source code: https://github.com/shakti155/Care-Flow.git
 - ▶️ YouTube: https://www.youtube.com/@shakti-p4n
 - 📊 Presentation: https://docs.google.com/presentation/d/12qzEgHnedn7GRkPWzeztueRwKlQEHq9-/edit?usp=sharing
+- - 📊 [Download the presentation](CareFlow_Hackathon_PPT_updated.pptx)
